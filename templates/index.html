@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Play Tennis Predictor</title>
+</head>
+<body style="font-family: Arial; padding: 20px;">
+    <h2>🎾 Play Tennis Predictor</h2>
+    <form method="POST">
+        Outlook:
+        <select name="outlook">
+            <option>Sunny</option>
+            <option>Overcast</option>
+            <option>Rain</option>
+        </select><br><br>
+
+        Temperature:
+        <select name="temperature">
+            <option>Hot</option>
+            <option>Mild</option>
+            <option>Cool</option>
+        </select><br><br>
+
+        Humidity:
+        <select name="humidity">
+            <option>High</option>
+            <option>Normal</option>
+        </select><br><br>
+
+        Wind:
+        <select name="wind">
+            <option>Weak</option>
+            <option>Strong</option>
+        </select><br><br>
+
+        <input type="submit" value="Predict">
+    </form>
+
+    {% if prediction %}
+        <h3>{{ prediction }}</h3>
+    {% endif %}
+</body>
+</html>
