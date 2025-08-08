@@ -68,5 +68,3 @@ Play\_Tennis\_Predictor/
 
 This project is an excellent introductory machine learning application—showcasing end-to-end functionality from data encoding to web-based prediction. You'll practice working with datasets, training models, and building simple user interfaces. It’s a perfect starting point for beginners eager to see how ML models run in real-world scenarios.
 
-::contentReference[oaicite:0]{index=0}
-```
